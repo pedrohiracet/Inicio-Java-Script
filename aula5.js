@@ -28,5 +28,15 @@ function editarCaixa(){
 
     caixa.style.border = grossura+'px '+tipo+' '+cor2
 
+    length = document.getElementById('alinhandotexto').value
+    caixa.style.textAlign = length
    
+    cortexto = document.getElementById('cordotexto').value
+    caixa.style.color = cortexto
+
+    tamanhotexto = document.getElementById('tamanhodotexto').value
+    caixa.style.fontSize = tamanhotexto+'px'
+
+    fontedotexto = document.getElementById('fontedotexto').value
+    caixa.style.fontFamily = fontedotexto
 }

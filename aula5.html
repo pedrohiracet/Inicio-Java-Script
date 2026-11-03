@@ -19,7 +19,7 @@
 
 Texto: <input id="texto" type="text"><br>
 Largura:<input id="largura" type="range" min="100" max="1000" value="500" ><br>
-Cor:<input id="cor" type="color" value="#ffffff"><br>
+Cor do fundo:<input id="cor" type="color" value="#ffffff"><br>
 Altura:<input id="altura" type="range" min="100" max="1000" value="500"><br>
 Borda: <input id="radius" type="range" value="0" min="100" max="1000"> <br>
 Contorno: <input id="grossura" type="number" style="width: 50px;" min="0">
@@ -31,8 +31,18 @@ Contorno: <input id="grossura" type="number" style="width: 50px;" min="0">
 </select>
 <input id="cor2" type="color" value="#000000"><br>
 Transição:<input id="transicao" type="number" max="10"><br>
-
-
+alinhamento de texto:<select name="" id="alinhandotexto">
+    <option value="left">Esquerda</option>
+    <option value="right">Direita</option>
+    <option value="center">Centro</option>
+</select><br>
+cor do texto:<input id="cordotexto" type="color" value="#ffffff"><br>
+tamanho do texto:<input type="number" id="tamanhodotexto"><br>
+Fonte do texto:<select name="" id="fontedotexto">
+    <option value="Times New Roman">Padrão</option>
+    <option value="Arial">Arial</option>
+    <option value="'Comic Sans MS">Comic Sans</option>
+</select>
     <button onclick="editarCaixa()">OK</button>
     
 </body>
